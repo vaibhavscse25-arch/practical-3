@@ -1,0 +1,24 @@
+<html>
+<title> Practical 3 </title>
+<body bgcolor = "grey">
+<h1> Vaibhav Pramod Sapat </h1>
+<h2> CS25055 </h2>
+<ol>
+<li> I </li>
+<li> am </li>
+<li> fine </li>
+</ol>
+<ul>
+<li> How </li>
+<li> are </li>
+<li> you </il>
+</ul>
+<dl>
+<dt> SECTION A </dt>
+<dd> God is Great </dd>
+</dl>
+<a href = "vaibhav EE.pdf">
+<h3><click here to go next pdf </h3>
+</a>
+<img src = "C:\Users\HP\Downloads\cricket.jpg" height="200" width="200">
+</html>
